@@ -1,0 +1,4 @@
+# No external dependencies — PyFinance Tracker runs on the Python standard
+# library only (sqlite3, argparse, csv, json, dataclasses, enum, unittest).
+#
+# Requires Python 3.9+
